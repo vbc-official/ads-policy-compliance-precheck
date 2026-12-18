@@ -1,0 +1,17 @@
+{
+  "name": "ads-policy-compliance-precheck",
+  "displayName": "Tiền kiểm nội dung quảng cáo tránh khóa TKQC và tuân thủ Luật QC 2026",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/ads-policy-compliance-precheck",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Tiền kiểm nội dung quảng cáo tránh khóa TKQC và tuân thủ Luật QC 2026 - Rà soát nội dung văn bản, hình ảnh | AI Skill Quảng cáo Tăng trưởng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Áp dụng skill ads-policy-compliance-precheck cho nghiệp vụ hiện tại",
+    "Kiểm tra dữ liệu đầu vào và checklist nghiệm thu cho ads-policy-compliance-precheck"
+  ]
+}
